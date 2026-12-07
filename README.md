@@ -6,7 +6,7 @@ If you design for the web, you should understand how it works. This introduction
 
 ## Day 1
 
-## 10:15 – 10:45 am · Intro: How the web works
+## 10:15 – 10:45 am · Intro
 
 - Web infrastructure: browser, server, code
   - "The cloud" and the physical infrastructure of the www

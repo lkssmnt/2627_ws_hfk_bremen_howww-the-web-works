@@ -6,7 +6,7 @@ Wer fürs Web gestaltet, sollte verstehen, wie es funktioniert. Diese Einführun
 
 ## Tag 1
 
-## 10:15 – 10:45 Uhr · Intro: Wie das Web funktioniert
+## 10:15 – 10:45 Uhr · Intro
 
 - Web-Infrastruktur: Browser, Server, Code
   - „Die Cloud“ und die physische Infrastruktur des www
